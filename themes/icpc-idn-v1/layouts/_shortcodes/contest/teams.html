@@ -1,0 +1,48 @@
+{{- $page := .Page }}
+
+{{- with index hugo.Data $page.Section (.Get "src") "teams" }}
+  {{- with .teams }}
+    <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4">
+      {{- range $team := . }}
+        {{- $img := "" }}
+        {{- if findRE "^[0-9]+$" $team.icpcId }}
+          {{- $img = $page.Resources.Get (printf "photos/%s.webp" $team.icpcId) }}
+        {{- end }}
+        <div class="col">
+          <div class="card h-100 shadow-sm border-light-subtle overflow-hidden">
+            {{- with $img }}
+              <img
+                src="{{ .RelPermalink }}"
+                class="card-img-top bg-secondary-subtle h-auto"
+                alt="Team {{ $team.displayName }}"
+                width="720"
+                height="480"
+                style="aspect-ratio: 3 / 2; object-fit: cover;"
+                loading="lazy"
+                decoding="async"
+              />
+            {{- end }}
+            <div class="card-body d-flex flex-column p-3">
+              <h2 class="card-title h6 fw-semibold mb-2 text-break">{{ $team.displayName }}</h2>
+              <ul class="list-unstyled small mb-2 text-body-secondary">
+                {{- range $team.contestants }}
+                  <li class="mb-1"><i class="bi bi-person me-1" aria-hidden="true"></i>{{ . }}</li>
+                {{- end }}
+              </ul>
+              <div class="small text-body-secondary border-top mt-auto pt-2">
+                <div><span class="fw-medium text-body">Coach:</span> {{ delimit $team.coaches ", " }}</div>
+                {{- with $team.cocoaches }}
+                  <div><span class="fw-medium text-body">Co-coach:</span> {{ delimit . ", " }}</div>
+                {{- end }}
+              </div>
+            </div>
+          </div>
+        </div>
+      {{- end }}
+    </div>
+  {{- else }}
+    <div class="alert alert-secondary fst-italic">No participating teams published yet. Please come back later.</div>
+  {{- end }}
+{{- else }}
+  <div class="alert alert-secondary fst-italic">No participating teams published yet. Please come back later.</div>
+{{- end }}
