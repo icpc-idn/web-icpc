@@ -1,0 +1,1104 @@
+{
+  "teams": [
+    {
+      "icpcId": "1148251",
+      "group": "international",
+      "displayName": "HCMUS-Tranquillitatis",
+      "contestants": [
+        "Hai Thanh Vo",
+        "Huu-An Le-Nguyen",
+        "Quoc Lam Vu"
+      ],
+      "coaches": [
+        "Vi-Minh Luong"
+      ]
+    },
+    {
+      "icpcId": "1148257",
+      "group": "international",
+      "displayName": "HCMUS-StarterTrio",
+      "contestants": [
+        "Huy Nguyen Pham Duc",
+        "Le Lam",
+        "Minh Nguyen Tan"
+      ],
+      "coaches": [
+        "Vi-Minh Luong"
+      ]
+    },
+    {
+      "icpcId": "1151522",
+      "group": "international",
+      "displayName": "1 MiB",
+      "contestants": [
+        "Kiyun Park",
+        "Minjae Kim",
+        "Yumin Park"
+      ],
+      "coaches": [
+        "Eunjung Kim"
+      ]
+    },
+    {
+      "icpcId": "1152007",
+      "group": "international",
+      "displayName": "NEU. dd if=/dev/random of=/dev/sda",
+      "contestants": [
+        "Hai Nguyen Trung",
+        "Minh Quang Nguyen",
+        "Nguyen Khac Thu"
+      ],
+      "coaches": [
+        "Thanh Hoang Nguyen"
+      ]
+    },
+    {
+      "icpcId": "1169015",
+      "group": "international",
+      "displayName": "PTIT. Battle Cats",
+      "contestants": [
+        "Duc Hoang Minh",
+        "Nam Ninh Duc",
+        "Vu Nguyen Anh"
+      ],
+      "coaches": [
+        "Son Nguyen Manh"
+      ],
+      "cocoaches": [
+        "Kien Bui Van"
+      ]
+    },
+    {
+      "icpcId": "1169016",
+      "group": "international",
+      "displayName": "PTIT. The Last Error",
+      "contestants": [
+        "Lam Bui Van",
+        "Trong Do Thanh",
+        "Vinh Ta The"
+      ],
+      "coaches": [
+        "Son Nguyen Manh"
+      ],
+      "cocoaches": [
+        "Kien Bui Van"
+      ]
+    },
+    {
+      "icpcId": "1171239",
+      "group": "international",
+      "displayName": "NYCU_unbeLEAFable",
+      "contestants": [
+        "Kang-Yu Yan",
+        "Meng-Ping Tsai",
+        "Zong-Ruei Shen"
+      ],
+      "coaches": [
+        "Min-Zheng Shieh"
+      ]
+    },
+    {
+      "icpcId": "1171667",
+      "group": "international",
+      "displayName": "cheese_cake",
+      "contestants": [
+        "CHENG-RUEI CHIANG",
+        "Chih-Han Hu",
+        "PO-CHUNG HUANG"
+      ],
+      "coaches": [
+        "Chi-Yeh Chen"
+      ]
+    },
+    {
+      "icpcId": "1174133",
+      "group": "international",
+      "displayName": "nobook",
+      "contestants": [
+        "Chi-En Chen",
+        "CHUN-YAO SHIH",
+        "Yi-An Wang"
+      ],
+      "coaches": [
+        "Pu-Jen Cheng"
+      ]
+    },
+    {
+      "icpcId": "1174134",
+      "group": "international",
+      "displayName": "YajuKingFlag",
+      "contestants": [
+        "CHAO-FENG TSAI",
+        "Ching-Yu Huang",
+        "Po-Kai Chen"
+      ],
+      "coaches": [
+        "Pu-Jen Cheng"
+      ]
+    },
+    {
+      "icpcId": "1174135",
+      "group": "international",
+      "displayName": "theseus_advantage",
+      "contestants": [
+        "Po-Han Wu",
+        "Ting-Wei Chang",
+        "Yi-Chun Chiu"
+      ],
+      "coaches": [
+        "Pu-Jen Cheng"
+      ]
+    },
+    {
+      "icpcId": "1176594",
+      "group": "international",
+      "displayName": "Dont Die Yet",
+      "contestants": [
+        "Hoeyun Jung",
+        "HyoKyu Kang",
+        "Jaehyeok Lee"
+      ],
+      "coaches": [
+        "Joo-Ho Lee"
+      ]
+    },
+    {
+      "icpcId": "1177988",
+      "group": "international",
+      "displayName": "HyeonWooJin",
+      "contestants": [
+        "Chanwoo Cho",
+        "Do-hyeon Kim",
+        "SEOKJIN LEE"
+      ],
+      "coaches": [
+        "Heejin Park"
+      ]
+    },
+    {
+      "icpcId": "1178597",
+      "group": "international",
+      "displayName": "Jobless",
+      "contestants": [
+        "Shi Wei Tia",
+        "Si Jie Tan",
+        "Yuhang Liu"
+      ],
+      "coaches": [
+        "Jithin Vachery"
+      ]
+    },
+    {
+      "icpcId": "1178598",
+      "group": "international",
+      "displayName": "3637",
+      "contestants": [
+        "Quang Lai Minh",
+        "Tien Nguyen Hoang",
+        "Van Quoc Bao Truong"
+      ],
+      "coaches": [
+        "Jithin Vachery"
+      ]
+    },
+    {
+      "icpcId": "1178599",
+      "group": "international",
+      "displayName": "linh",
+      "contestants": [
+        "Duc Giang Trung Minh",
+        "Duong Ngo",
+        "Khoi Le Trong"
+      ],
+      "coaches": [
+        "Jithin Vachery"
+      ]
+    },
+    {
+      "icpcId": "1178697",
+      "group": "international",
+      "displayName": "Afterlife",
+      "contestants": [
+        "Jaeyoung Park",
+        "Woojin Lee",
+        "Yudam Lee"
+      ],
+      "coaches": [
+        "Wook-Shin Han"
+      ]
+    },
+    {
+      "icpcId": "1179225",
+      "group": "international",
+      "displayName": "DreamingNoBubble",
+      "contestants": [
+        "HSING-YU TENG",
+        "LO WEN-CHIEN",
+        "TZU-SIAN WANG"
+      ],
+      "coaches": [
+        "Chih-Ya Shen"
+      ]
+    },
+    {
+      "icpcId": "1179249",
+      "group": "international",
+      "displayName": "No_AC_No_Home",
+      "contestants": [
+        "CHENG-CHIEH KUO",
+        "HSIN-HUNG TU",
+        "Wei-Ren Chen"
+      ],
+      "coaches": [
+        "Chuang-Chieh Lin"
+      ],
+      "cocoaches": [
+        "CHENG-YU KAO"
+      ]
+    },
+    {
+      "icpcId": "1179253",
+      "group": "international",
+      "displayName": "sesselesu!",
+      "contestants": [
+        "David MEMARNISHVILI",
+        "Mani Zare",
+        "Zihan Zhu"
+      ],
+      "coaches": [
+        "Shell Ying Huang"
+      ],
+      "cocoaches": [
+        "Zong Yu Lee"
+      ]
+    },
+    {
+      "icpcId": "1179254",
+      "group": "international",
+      "displayName": "MAAnsur",
+      "contestants": [
+        "AKEZHAN ASKAR",
+        "ALIHAN MIRLANOVICH AIDARBEKOV",
+        "MAXIM TSOY"
+      ],
+      "coaches": [
+        "Shell Ying Huang"
+      ],
+      "cocoaches": [
+        "Zong Yu Lee"
+      ]
+    },
+    {
+      "icpcId": "1179260",
+      "group": "international",
+      "displayName": "Stars Compiled",
+      "contestants": [
+        "AHMED SALEH T ALHASHIM",
+        "Jarif Rahman",
+        "Swe Hon Yeo"
+      ],
+      "coaches": [
+        "Shell Ying Huang"
+      ],
+      "cocoaches": [
+        "Zong Yu Lee"
+      ]
+    },
+    {
+      "icpcId": "1181892",
+      "group": "international",
+      "displayName": "BKDN.Fortunati",
+      "contestants": [
+        "Diep Tien Hoang",
+        "Minh Hieu Nguyen",
+        "Tan Khoi Duong"
+      ],
+      "coaches": [
+        "Minh Tuan Pham"
+      ]
+    },
+    {
+      "icpcId": "1182763",
+      "group": "international",
+      "displayName": "HCMUT Penguinness",
+      "contestants": [
+        "Nguyen Manh Thi",
+        "Thái Trung Hiếu",
+        "Vo Nguyen Nhat Duy"
+      ],
+      "coaches": [
+        "Tuan Anh Tran"
+      ]
+    },
+    {
+      "icpcId": "1182769",
+      "group": "international",
+      "displayName": "NightCodingKnightUnited",
+      "contestants": [
+        "Jui Kao",
+        "Wei-Chan Ho",
+        "Yin-Lun Du"
+      ],
+      "coaches": [
+        "Chi-Yeh Chen"
+      ]
+    },
+    {
+      "icpcId": "1183362",
+      "group": "international",
+      "displayName": "4.5 ★★★★⯪ (777☘ reviews) ☺",
+      "contestants": [
+        "Clayton Luther Young",
+        "Nathan Keith Poernama",
+        "Rupert Hokada"
+      ],
+      "coaches": [
+        "Wenchuan Mu"
+      ]
+    },
+    {
+      "icpcId": "1184296",
+      "group": "international",
+      "displayName": "forced to be dash space dash asterisk",
+      "contestants": [
+        "Pakapim Eua-anant",
+        "Pasin Pornsiwakul",
+        "Sarit Pasiphol"
+      ],
+      "coaches": [
+        "Nat Pavasant"
+      ]
+    },
+    {
+      "icpcId": "1185507",
+      "group": "international",
+      "displayName": "FPTU Context Window Overflow",
+      "contestants": [
+        "Cong Luan Tran",
+        "Ho Phuoc An Nguyen",
+        "Nguyen Duy Khanh"
+      ],
+      "coaches": [
+        "Bui Ngoc Anh"
+      ],
+      "cocoaches": [
+        "Khanh Vo Hong"
+      ]
+    },
+    {
+      "icpcId": "1185508",
+      "group": "international",
+      "displayName": "FPTU Algorillas",
+      "contestants": [
+        "Nguyen Phi Long",
+        "Tran Nhat Thang",
+        "Vo Gia Linh"
+      ],
+      "coaches": [
+        "Bui Ngoc Anh"
+      ],
+      "cocoaches": [
+        "Vu Thi Thuy Duong"
+      ]
+    },
+    {
+      "icpcId": "1186659",
+      "group": "international",
+      "displayName": "VinEnsure",
+      "contestants": [
+        "Giang Nguyen Son",
+        "Nhat Nam Nguyen",
+        "Quy Phu Tang Le"
+      ],
+      "coaches": [
+        "Dung D. Le"
+      ]
+    },
+    {
+      "icpcId": "1190594",
+      "group": "national",
+      "displayName": "lembut is gonna win the game",
+      "contestants": [
+        "Emmanuel Candra Sulistiawan",
+        "Joceline Araki",
+        "Jonathan Tandiawan"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190595",
+      "group": "national",
+      "displayName": "MamaCoco",
+      "contestants": [
+        "Fatih Naufal Habibillah",
+        "Sultan Kanz",
+        "Thesen Wijaya"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190596",
+      "group": "national",
+      "displayName": "day 1 masuk icc",
+      "contestants": [
+        "Benediktus Gianto Jarod",
+        "Muh. Al Haritsa",
+        "Zulfahmi"
+      ],
+      "coaches": [
+        "Muhammad Abdillah Rahmat"
+      ]
+    },
+    {
+      "icpcId": "1190597",
+      "group": "national",
+      "displayName": "Absolute Cinema.mkv",
+      "contestants": [
+        "Jiriki Joeng",
+        "Michael Hartono",
+        "Vergeo Gunawan"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190598",
+      "group": "national",
+      "displayName": "DoaAyahRestuIbu",
+      "contestants": [
+        "Benedict Presley",
+        "Kloce Saragih",
+        "Mochammad Fariz Rifqi Rizqulloh"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190599",
+      "group": "national",
+      "displayName": "when yh bisa wf",
+      "contestants": [
+        "Daffa Rayhan Ananda",
+        "Galih Nur Rizqy",
+        "Vincent Valentino Oei"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190600",
+      "group": "national",
+      "displayName": "New CP Leak",
+      "contestants": [
+        "Christian Brandon",
+        "Frederick Kamsono",
+        "Nathanael Pratama"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190601",
+      "group": "national",
+      "displayName": "pingin sejago GPT",
+      "contestants": [
+        "Kevin Cornellius Widjaja",
+        "Roberto Eugenio Sugiarto",
+        "Yose Yehezkiel Maranata"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190602",
+      "group": "national",
+      "displayName": "mamaa, pengen masuk APAC",
+      "contestants": [
+        "Evan William Winarto",
+        "Jonathan Alston Jayapurnama",
+        "Lionel Untung Wijaya"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190603",
+      "group": "national",
+      "displayName": "AVG RAREFISH SPEAKER",
+      "contestants": [
+        "Kaysan Navid Musyaffa",
+        "Putu Rizki Manik Widiadnyana",
+        "Vincent Armando"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190604",
+      "group": "national",
+      "displayName": "WAduh TLEdor, high coRTEsol, MLEdak",
+      "contestants": [
+        "Clement Kevin Tanadi",
+        "Dimas Bayu Nugroho",
+        "Victoriano Santosa"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190605",
+      "group": "national",
+      "displayName": "TriTrieTree",
+      "contestants": [
+        "Jingglang Galih Rinenggan",
+        "Muhammad Nafis Habibi",
+        "Niko Samuel Simanjuntak"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190606",
+      "group": "national",
+      "displayName": "saya akan lawan",
+      "contestants": [
+        "Azka Rizqullah Ramadhani",
+        "I Gusti Ngurah Arya Sudewa",
+        "Mathias Adya Diwangkara Suganda"
+      ],
+      "coaches": [
+        "Agus Budi Raharjo"
+      ]
+    },
+    {
+      "icpcId": "1190607",
+      "group": "national",
+      "displayName": "where the party at? (tribute to bg Vanes btw)",
+      "contestants": [
+        "Adha Rizki Khawa Rizmi",
+        "Mia Aurelia",
+        "Muhammad Ilham"
+      ],
+      "coaches": [
+        "Morteza Muthahhari"
+      ]
+    },
+    {
+      "icpcId": "1190608",
+      "group": "national",
+      "displayName": "bismillah aja dulu",
+      "contestants": [
+        "Muhammad Iqbal Raihan",
+        "Muhammad Zaki",
+        "Yusuf Faishal"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190609",
+      "group": "national",
+      "displayName": "67",
+      "contestants": [
+        "Christianus Arkazora Setyawan",
+        "Jeremy Gerald Sutanto",
+        "Kalif Kai Permadi"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190610",
+      "group": "national",
+      "displayName": "Crispy MSG",
+      "contestants": [
+        "Albertus Christian Poandy",
+        "Aloisius Adrian Stevan Gunawan",
+        "Michael Alexander Angkawijaya"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190611",
+      "group": "national",
+      "displayName": "El When Yh",
+      "contestants": [
+        "Jonathan Sebastian Sindhu",
+        "Nicholas Edward",
+        "Tirta Bayu Laksmana"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190612",
+      "group": "national",
+      "displayName": "Ah Papoy Lah",
+      "contestants": [
+        "Hisyam Prasetyo",
+        "Labib Habibillah",
+        "Rozan Laudzai"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190613",
+      "group": "national",
+      "displayName": "fortinaiti ila babaji",
+      "contestants": [
+        "Anthony Rudolfo",
+        "Atanasius Brilliant Siringo Ringo",
+        "Valent Nathanael"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190614",
+      "group": "national",
+      "displayName": "diajak kak zaky ikut inc icpc",
+      "contestants": [
+        "Irsyad Rahmadian Al Khalifa",
+        "Muhammad Hammas Fathurrahman",
+        "Muhammad Zaky Amani"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190615",
+      "group": "national",
+      "displayName": "Cap(e)ybara",
+      "contestants": [
+        "Bima Rahmadani Arifandi",
+        "Michael Gunawan",
+        "Vandyka Suryadi"
+      ],
+      "coaches": [
+        "Husnul Hakim"
+      ]
+    },
+    {
+      "icpcId": "1190616",
+      "group": "national",
+      "displayName": "aku sih yes",
+      "contestants": [
+        "Bermulya Anugrah Putra",
+        "Faishal Falih",
+        "Maximus Quinn Hertada"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190617",
+      "group": "national",
+      "displayName": "MEOWing",
+      "contestants": [
+        "Mifzal Arif Maulana",
+        "Muhammad Fikri Anwar",
+        "Rafiqi Abyan Rasyadan"
+      ],
+      "coaches": [
+        "Bayu Rahayudi"
+      ]
+    },
+    {
+      "icpcId": "1190618",
+      "group": "national",
+      "displayName": "GK",
+      "contestants": [
+        "Manuel Silalahi",
+        "Nashiruddin Akram",
+        "Natanael I Manurung"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190619",
+      "group": "national",
+      "displayName": "KAPAL KARGO BANYUWANGI",
+      "contestants": [
+        "Brandon Johan",
+        "Elicia Tjio",
+        "Juan Kahan Vinste"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190620",
+      "group": "national",
+      "displayName": "Automemoir",
+      "contestants": [
+        "Emilio Justin",
+        "Jonathan Kris",
+        "Kevin Wirya Valerian"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190621",
+      "group": "national",
+      "displayName": "javACisKEY",
+      "contestants": [
+        "Ilham Ligar Samudra",
+        "Muhammad Fakhri Mubarok",
+        "Rana Azka Hanania"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190622",
+      "group": "national",
+      "displayName": "paha babi",
+      "contestants": [
+        "Christian Sadikin",
+        "Kevin Sadikin",
+        "Takeshi Henderson Herman"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190623",
+      "group": "national",
+      "displayName": "DFS",
+      "contestants": [
+        "Dimas Setiaji",
+        "Frenaldy Bestabba Hasugian",
+        "Steven Alvin Christian"
+      ],
+      "coaches": [
+        "Agus Budi Raharjo"
+      ]
+    },
+    {
+      "icpcId": "1190624",
+      "group": "national",
+      "displayName": "while (!accepted) { cry(); submit(); blame(teammate); }",
+      "contestants": [
+        "Evelyn",
+        "Jesslyn Caroline",
+        "Justin Wisely"
+      ],
+      "coaches": [
+        "Yudi Umar"
+      ]
+    },
+    {
+      "icpcId": "1190625",
+      "group": "national",
+      "displayName": "Nasi cumi hitam madura pak kris",
+      "contestants": [
+        "Johansen Tan",
+        "Leroy Orvill",
+        "Vinita Patricia"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190626",
+      "group": "national",
+      "displayName": "trieHard",
+      "contestants": [
+        "Aufa Rienaldifaza Ahmad",
+        "Juan Siagian",
+        "Nicholas Wise Saragih"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190627",
+      "group": "national",
+      "displayName": "Universitas IPB (UI)",
+      "contestants": [
+        "AHMAD NABIL FACHRI",
+        "Hasan",
+        "Raditia Al Fattah"
+      ],
+      "coaches": [
+        "Mushthofa Mushthofa"
+      ]
+    },
+    {
+      "icpcId": "1190628",
+      "group": "national",
+      "displayName": "Kami Takut Sama Penghuni Leaderboard",
+      "contestants": [
+        "Adrian Nathanael Setiawan",
+        "Nicholas",
+        "Tito Harland"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    },
+    {
+      "icpcId": "1190629",
+      "group": "national",
+      "displayName": "2peak1larp",
+      "contestants": [
+        "Kassfil Aziz",
+        "Muhammad Royyan",
+        "Rizqy Alhabsi"
+      ],
+      "coaches": [
+        "Morteza Muthahhari"
+      ]
+    },
+    {
+      "icpcId": "1190630",
+      "group": "national",
+      "displayName": "Git Gud",
+      "contestants": [
+        "Andhika Rahman Putra",
+        "Cristian Hendri",
+        "Fachri Al Faqih"
+      ],
+      "coaches": [
+        "Mira Suryani"
+      ]
+    },
+    {
+      "icpcId": "1190631",
+      "group": "national",
+      "displayName": "Eagle 2",
+      "contestants": [
+        "Eric Irwanto",
+        "Glorious Ariel Heaveniawan Purwoto",
+        "Sebastian Tanair"
+      ],
+      "coaches": [
+        "Robertus Hudi"
+      ]
+    },
+    {
+      "icpcId": "1190632",
+      "group": "national",
+      "displayName": "ShockCode",
+      "contestants": [
+        "Geraldo Nathanael",
+        "Ian Mahendra Setiawan",
+        "Justin Susanto"
+      ],
+      "coaches": [
+        "Husnul Hakim"
+      ]
+    },
+    {
+      "icpcId": "1190633",
+      "group": "national",
+      "displayName": "Mie Ayam Euler",
+      "contestants": [
+        "Adiputra Darmaji",
+        "Bryan Nugraha",
+        "Jason Chua"
+      ],
+      "coaches": [
+        "Bakti Amirul Jabar"
+      ]
+    },
+    {
+      "icpcId": "1190634",
+      "group": "national",
+      "displayName": "1e6+7",
+      "contestants": [
+        "Arief F-sa Wijaya",
+        "Mohammad Haafiz",
+        "MUHAMMAD AZZAR"
+      ],
+      "coaches": [
+        "Yudi Widhiyasana"
+      ],
+      "cocoaches": [
+        "Fitri Diani"
+      ]
+    },
+    {
+      "icpcId": "1190635",
+      "group": "national",
+      "displayName": "Looking for FS",
+      "contestants": [
+        "Bagas Anggareksa Irsyad Dhanisywara",
+        "Moses Antoni",
+        "Revy Satya Gunawan"
+      ],
+      "coaches": [
+        "Ahmad Nasikun"
+      ]
+    },
+    {
+      "icpcId": "1190636",
+      "group": "national",
+      "displayName": "Nasi Padang Lauk Rendang",
+      "contestants": [
+        "Dzaki Fathul 'Alim Cahyo",
+        "Muhammad Akbar Suryawan",
+        "Nabil Al Gazaska Warno Putra"
+      ],
+      "coaches": [
+        "Sandy Kurniawan"
+      ]
+    },
+    {
+      "icpcId": "1190637",
+      "group": "national",
+      "displayName": "nasi ayam gratis aku",
+      "contestants": [
+        "Andika Pratama Putra Nugraha",
+        "Andro Lay",
+        "Ridho Aditya Rosman Eka Putra"
+      ],
+      "coaches": [
+        "Daniel Febrian Sengkey"
+      ]
+    },
+    {
+      "icpcId": "1190638",
+      "group": "national",
+      "displayName": "Pemula (pemain udah lama)",
+      "contestants": [
+        "Afif Fadilah Rahman",
+        "Muhammad Rian Anugrah",
+        "Nabila Attaya Putri Cahyadi"
+      ],
+      "coaches": [
+        "Rosa Ariani Sukamto"
+      ]
+    },
+    {
+      "icpcId": "1190639",
+      "group": "national",
+      "displayName": "pejuang travel hari rabu",
+      "contestants": [
+        "Muhammad Adha Ridwan",
+        "Ranashahira Reztaputri",
+        "Razi Rachman Widyadhana"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190640",
+      "group": "national",
+      "displayName": "Anchovy",
+      "contestants": [
+        "Giovanna Edeline Tanudjaja",
+        "Nisa Fatharani",
+        "Queen Florencia"
+      ],
+      "coaches": [
+        "Dany Eka Saputra"
+      ]
+    },
+    {
+      "icpcId": "1190641",
+      "group": "national",
+      "displayName": "Hopeless",
+      "contestants": [
+        "Ariel Sitorus",
+        "Nathan Marpaung",
+        "Richard Samuel"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190642",
+      "group": "national",
+      "displayName": "sehari dihidup",
+      "contestants": [
+        "David Christian",
+        "Matthew Allen Reynaldo",
+        "Raditya Sastaka"
+      ],
+      "coaches": [
+        "Fazat Nur Azizah"
+      ]
+    },
+    {
+      "icpcId": "1190643",
+      "group": "national",
+      "displayName": "Bersama Michael membangun negeri",
+      "contestants": [
+        "Anders Willard Leo",
+        "Andreas Timothy",
+        "Michael Ignasius"
+      ],
+      "coaches": [
+        "Denny Denny"
+      ],
+      "cocoaches": [
+        "Ammar Fathin Sabili"
+      ]
+    }
+  ]
+}

@@ -25,6 +25,7 @@ programming competition among the universities of the world.
   * [Registration Flow](registration)
   * [Competition Rules](rules)
   * [Judging System](judging)
+  * [Participating Teams](teams)
   * Problemset: N/A
   * Editorial: N/A
   * Dataset: N/A
