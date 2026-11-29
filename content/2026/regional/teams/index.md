@@ -8,6 +8,6 @@ menuTitle = 'Teams'
 +++
 
 
-A total of 80 teams participated in The 2026 ICPC Asia Jakarta Regional Contest.
+A total of 80 teams from 37 universities participated in The 2026 ICPC Asia Jakarta Regional Contest.
 
 {{< contest/teams src="regional-jakarta" >}}
