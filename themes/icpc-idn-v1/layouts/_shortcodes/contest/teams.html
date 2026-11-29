@@ -2,13 +2,48 @@
 
 {{- with index hugo.Data $page.Section (.Get "src") "teams" }}
   {{- with .teams }}
-    <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4">
-      {{- range $team := . }}
+    {{- $teams := . }}
+    {{- $universities := slice }}
+    {{- range $teams }}
+      {{- if and .university (not (in $universities .university)) }}
+        {{- $universities = $universities | append .university }}
+      {{- end }}
+    {{- end }}
+    {{- $universities = sort $universities }}
+
+    <div class="mb-3" data-teams-filter-container>
+      <label for="university-filter" class="form-label fw-medium mb-1">Filter by university</label>
+      <div class="row g-2 align-items-center">
+        <div class="col-12 col-sm-8">
+          <select
+            id="university-filter"
+            class="form-select"
+            data-teams-filter-select
+            data-total-teams="{{ len $teams }}"
+            data-total-universities="{{ len $universities }}"
+          >
+            <option value="">All universities ({{ len $teams }} teams)</option>
+            {{- range $u := $universities }}
+              {{- $count := len (where $teams "university" $u) }}
+              <option value="{{ $u }}">{{ $u }} ({{ $count }})</option>
+            {{- end }}
+          </select>
+        </div>
+        <div class="col-12 col-sm-4">
+          <div class="small text-body-secondary" data-teams-filter-status aria-live="polite">
+            Showing {{ len $teams }} teams from {{ len $universities }} universities
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4" data-teams-grid>
+      {{- range $team := $teams }}
         {{- $img := "" }}
         {{- if findRE "^[0-9]+$" $team.icpcId }}
           {{- $img = $page.Resources.Get (printf "photos/%s.webp" $team.icpcId) }}
         {{- end }}
-        <div class="col">
+        <div class="col" data-team-card data-university="{{ $team.university }}">
           <div class="card h-100 shadow-sm border-light-subtle overflow-hidden">
             {{- with $img }}
               <img
@@ -23,7 +58,12 @@
               />
             {{- end }}
             <div class="card-body d-flex flex-column p-3">
-              <h2 class="card-title h6 fw-semibold mb-2 text-break">{{ $team.displayName }}</h2>
+              <h2 class="card-title h6 fw-semibold mb-1 text-break">{{ $team.displayName }}</h2>
+              {{- with $team.university }}
+                <div class="small text-primary-emphasis fw-medium mb-2 text-break">
+                  <i class="bi bi-mortarboard me-1" aria-hidden="true"></i>{{ . }}
+                </div>
+              {{- end }}
               <ul class="list-unstyled small mb-2 text-body-secondary">
                 {{- range $team.contestants }}
                   <li class="mb-1"><i class="bi bi-person me-1" aria-hidden="true"></i>{{ . }}</li>
