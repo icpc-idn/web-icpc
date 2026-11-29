@@ -26,9 +26,8 @@ programming competition among the universities of the world.
   * [Competition Rules](rules)
   * [Judging System](judging)
   * [Participating Teams](teams)
-  * Problemset: N/A
-  * Editorial: N/A
-  * Dataset: N/A
+  * [Problemset & Editorial](https://tlx.toki.id/problems/icpc-jakarta-2026)
+  * Task Materials: N/A
   * Scoreboard: N/A
   * Live Stream: https://bit.ly/icpc-jakarta-2026-live
 
