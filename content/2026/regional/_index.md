@@ -29,6 +29,7 @@ programming competition among the universities of the world.
   * Editorial: N/A
   * Dataset: N/A
   * Scoreboard: N/A
+  * Live Stream: https://bit.ly/icpc-jakarta-2026-live
 
 
 ### Prizes
