@@ -38,7 +38,7 @@
     </div>
 
     <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4" data-teams-grid>
-      {{- range $team := $teams }}
+      {{- range $team := sort $teams "displayName" }}
         {{- $img := "" }}
         {{- if findRE "^[0-9]+$" $team.icpcId }}
           {{- $img = $page.Resources.Get (printf "photos/%s.webp" $team.icpcId) }}
