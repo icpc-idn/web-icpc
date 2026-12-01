@@ -1,10 +1,10 @@
 +++
 title = 'ICPC Jakarta Participating Teams'
 date = '2026-11-29T00:00:00+07:00'
-weight = 52
+weight = 19
 
 [params]
-menuTitle = 'Teams'
+menuTitle = 'Participating Teams'
 +++
 
 

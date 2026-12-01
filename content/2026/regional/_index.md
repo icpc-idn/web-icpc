@@ -23,13 +23,13 @@ programming competition among the universities of the world.
 
   * [Eligibility Rules](eligibility)
   * [Registration Flow](registration)
+  * [Participating Teams](teams)
   * [Competition Rules](rules)
   * [Judging System](judging)
-  * [Participating Teams](teams)
   * [Problemset & Editorial](https://tlx.toki.id/problems/icpc-jakarta-2026)
   * Task Materials: N/A
   * Scoreboard: N/A
-  * Live Stream: https://bit.ly/icpc-jakarta-2026-live
+  * [Live Stream](https://www.youtube.com/live/i6IR4azv3cA)
 
 
 ### Prizes
