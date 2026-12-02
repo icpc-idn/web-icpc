@@ -1,51 +1,46 @@
 {{- $page := .Page }}
 
 {{- with index hugo.Data $page.Section (.Get "src") "teams" }}
+  {{- $organizations := .organizations }}
+
   {{- with .teams }}
-    {{- $teams := . }}
-    {{- $universities := slice }}
-    {{- range $teams }}
-      {{- if and .university (not (in $universities .university)) }}
-        {{- $universities = $universities | append .university }}
-      {{- end }}
+    {{- $organizationName := newScratch }}
+    {{- $organizationCount := newScratch }}
+    {{- range . }}
+      {{- $organizationName.Set (index $organizations .organizationId) .organizationId }}
+      {{- $organizationCount.Add .organizationId 1 }}
     {{- end }}
-    {{- $universities = sort $universities }}
 
     <div class="mb-3" data-teams-filter-container>
       <label for="university-filter" class="form-label fw-medium mb-1">Filter by university</label>
       <div class="row g-2 align-items-center">
-        <div class="col-12 col-sm-8">
+        <div class="col-12">
           <select
             id="university-filter"
             class="form-select"
             data-teams-filter-select
-            data-total-teams="{{ len $teams }}"
-            data-total-universities="{{ len $universities }}"
+            data-total-teams="{{ len . }}"
+            data-total-organizations="{{ len $organizationCount.Values }}"
           >
-            <option value="">All universities ({{ len $teams }} teams)</option>
-            {{- range $u := $universities }}
-              {{- $count := len (where $teams "university" $u) }}
-              <option value="{{ $u }}">{{ $u }} ({{ $count }})</option>
+            <option value="">All universities ({{ len . }})</option>
+            {{- range $name, $id := $organizationName.Values }}
+              <option value="{{ $id }}">{{ $name }} ({{ $organizationCount.Get $id }})</option>
             {{- end }}
           </select>
         </div>
-        <div class="col-12 col-sm-4">
+        <div class="col-12">
           <div class="small text-body-secondary" data-teams-filter-status aria-live="polite">
-            Showing {{ len $teams }} teams from {{ len $universities }} universities
+            Showing 0 teams from 0 universities
           </div>
         </div>
       </div>
     </div>
 
     <div class="row row-cols-1 row-cols-sm-2 g-3 mb-4" data-teams-grid>
-      {{- range $team := sort $teams "displayName" }}
-        {{- $img := "" }}
-        {{- if findRE "^[0-9]+$" $team.icpcId }}
-          {{- $img = $page.Resources.Get (printf "photos/%s.webp" $team.icpcId) }}
-        {{- end }}
-        <div class="col" data-team-card data-university="{{ $team.university }}">
+      {{- range $team := sort . "displayName" }}
+        <div class="col" data-team-card data-orgid="{{ $team.organizationId }}">
           <div class="card h-100 shadow-sm border-light-subtle overflow-hidden">
-            {{- with $img }}
+            {{- with $page.Resources.Get (printf "photos/%s.webp" $team.icpcId) }}
               <img
                 src="{{ .RelPermalink }}"
                 class="card-img-top bg-secondary-subtle h-auto"
@@ -59,20 +54,22 @@
             {{- end }}
             <div class="card-body d-flex flex-column p-3">
               <h2 class="card-title h6 fw-semibold mb-1 text-break">{{ $team.displayName }}</h2>
-              {{- with $team.university }}
+              {{- with index $organizations $team.organizationId }}
                 <div class="small text-primary-emphasis fw-medium mb-2 text-break">
                   <i class="bi bi-mortarboard me-1" aria-hidden="true"></i>{{ . }}
                 </div>
               {{- end }}
               <ul class="list-unstyled small mb-2 text-body-secondary">
-                {{- range $team.contestants }}
+                {{- range sort ($team.contestants | default slice) }}
                   <li class="mb-1"><i class="bi bi-person me-1" aria-hidden="true"></i>{{ . }}</li>
                 {{- end }}
               </ul>
               <div class="small text-body-secondary border-top mt-auto pt-2">
-                <div><span class="fw-medium text-body">Coach:</span> {{ delimit $team.coaches ", " }}</div>
-                {{- with $team.cocoaches }}
-                  <div><span class="fw-medium text-body">Co-coach:</span> {{ delimit . ", " }}</div>
+                {{- range sort ($team.coaches | default slice) }}
+                  <div><span class="fw-medium text-body">Coach:</span> {{ . }}</div>
+                {{- end }}
+                {{- range sort ($team.cocoaches | default slice) }}
+                  <div><span class="fw-medium text-body">Co-coach:</span> {{ . }}</div>
                 {{- end }}
               </div>
             </div>
