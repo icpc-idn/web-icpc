@@ -1,4 +1,4 @@
 title = 'ICPC Indonesia'
-baseURL = 'https://icpc-idn.github.io/web-icpc/'
+baseURL = 'https://idn.apac.icpc.global/'
 locale = 'en-us'
 theme = 'icpc-idn-v1'
